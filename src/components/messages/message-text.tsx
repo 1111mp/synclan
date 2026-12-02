@@ -37,10 +37,6 @@ function TextMessage({ ref, message }: Props) {
 
   const { t } = useTranslation();
 
-  useImperativeHandle(ref, () => ({
-    onCopy: onCopyHandler,
-  }));
-
   // oxlint-disable-next-line react-hooks/exhaustive-deps
   const initialState = useMemo(() => parseTextMessageContent(content), []);
 
@@ -55,6 +51,10 @@ function TextMessage({ ref, message }: Props) {
       await lexicalMessageRef.current.onCopy();
     }
   };
+
+  useImperativeHandle(ref, () => ({
+    onCopy: onCopyHandler,
+  }));
 
   if (typeof initialState === 'string') {
     return (
