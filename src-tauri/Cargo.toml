@@ -60,10 +60,9 @@ serde = { workspace = true, features = ["derive"] }
 serde_json = { workspace = true }
 serde_qs = "1.1.3"
 serde_yaml_ng = { workspace = true }
-socketioxide = { version = "0.19.0", features = [
+socketioxide = { version = "0.19.1", features = [
   "extensions",
   "state",
-  "tracing",
   "v4",
 ] }
 sqlx = { version = "0.9.0", features = [
