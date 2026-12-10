@@ -572,9 +572,9 @@ dependencies = [
 
 [[package]]
 name = "axum_typed_multipart"
-version = "0.17.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9d5b17d41717e718fd1f973354ce9447f2406e5ac51781a7f745758e34c63e43"
+checksum = "77d58e54c55fd6d5948335ff4e59f7b312ba5cdcee54c45af1ea505cf7908059"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -584,6 +584,7 @@ dependencies = [
  "chrono",
  "futures-core",
  "futures-util",
+ "jiff 1.0.3",
  "rust_decimal",
  "tempfile",
  "thiserror 2.0.21",
@@ -593,9 +594,9 @@ dependencies = [
 
 [[package]]
 name = "axum_typed_multipart_macros"
-version = "0.17.0"
+version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0fbbae315ceda6383fc2268384aa6555600c22c36c4e557f5a236ded183d2bb5"
+checksum = "f1ca5d4524e7d63c2b71c7d3272722caa7f81118e10072dbb784aac269f7833c"
 dependencies = [
  "darling 0.24.1",
  "heck 0.5.0",
