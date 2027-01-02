@@ -21,8 +21,8 @@ importers:
         specifier: ^0.27.20
         version: 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fontsource-variable/inter':
-        specifier: ^5.3.0
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.3
       '@hookform/resolvers':
         specifier: ^7.0.0
         version: 7.1.1(ajv-formats@2.1.1(ajv@8.21.0))(ajv@8.21.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
@@ -168,8 +168,8 @@ importers:
         specifier: ^19.2.8
         version: 19.3.1(react@19.3.1)
       react-dropzone:
-        specifier: ^20.1.1
-        version: 20.2.3(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^21.0.0
+        version: 21.0.0(@types/react@19.3.4)(react@19.3.1)
       react-error-boundary:
         specifier: ^6.1.4
         version: 6.1.7(@types/react@19.3.4)(react@19.3.1)
@@ -813,8 +813,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource-variable/inter@5.3.2':
-    resolution: {integrity: sha512-uCZvVMkXSHx/ZIfx4ahVFFH1iyI+Lm2utPI5X12NXXfoAjWBm50tC6N9clm5vBrAl0Fm0sa5Vrnr1qYGcEs67A==}
+  '@fontsource-variable/inter@6.0.3':
+    resolution: {integrity: sha512-QzlUocp2GxMmIfps17LnUZytDXffgL7UM+1t2h36j0am6bKF1WMsyaBspS5/J3vTF6me+IIyvO0xzKwE82dkDw==}
 
   '@hookform/resolvers@7.1.1':
     resolution: {integrity: sha512-87im8Z4jhHDbqQcCfaoNpukr0lYGZRxpNdjgN64Q/yZ0Gp1pVXX5FqMzziHA7rAVwYSyDKIgK64OTbQbdfGRiQ==}
@@ -5326,8 +5326,8 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-dropzone@20.2.3:
-    resolution: {integrity: sha512-FjjKccxEb43zRIgfjeYS7EAhz2FzRXZmql4ypBTSqb3uxW30QaCYCCtjAyYNbRBxCHBtf7lGeoBaunKC7pV+0g==}
+  react-dropzone@21.0.0:
+    resolution: {integrity: sha512-+s1lm32gbqH8avgDKArTeSnS46k0TN8DtqOPXHCBj92h21PhukdH1xzpIMhLv0SiJY9eyJOucfnnqoM9h7NnLA==}
     engines: {node: '>= 22'}
     peerDependencies:
       '@types/react': '*'
@@ -6842,7 +6842,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource-variable/inter@5.3.2': {}
+  '@fontsource-variable/inter@6.0.3': {}
 
   '@hookform/resolvers@7.1.1(ajv-formats@2.1.1(ajv@8.21.0))(ajv@8.21.0)(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
     dependencies:
@@ -11507,7 +11507,7 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-dropzone@20.2.3(@types/react@19.3.4)(react@19.3.1):
+  react-dropzone@21.0.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       attr-accept: 4.0.1
       file-selector: 5.0.3
